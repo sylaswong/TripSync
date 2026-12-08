@@ -12,6 +12,7 @@
   - `ItineraryView.swift`：MapKit 交互地图 + 路线连线 + 可拖拽时间轴 + 共享凭证
   - `ExpenseView.swift`：AA 记账、多币种折算与最优清算方案
   - `TeamView.swift`：小队视角切换、共享行前清单与 Markdown 导出
+- `TripSync/Assets.xcassets`：应用图标 AppIcon（XcodeGen 编入 App）
 - `project.yml`：XcodeGen 工程配置文件（用于自动生成 `.xcodeproj`）
 - `.github/workflows/build-ipa.yml`：GitHub Actions 云端自动编译未签名 `.ipa` 工作流
 

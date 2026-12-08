@@ -9,6 +9,11 @@ targets:
     platform: iOS
     sources:
       - path: TripSync
+        excludes:
+          - "Assets.xcassets"
+      - path: TripSync/Assets.xcassets
+        group: TripSync
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.tripsync.app
@@ -20,3 +25,4 @@ targets:
         SWIFT_VERSION: "5.9"
         MARKETING_VERSION: "1.0.0"
         CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
